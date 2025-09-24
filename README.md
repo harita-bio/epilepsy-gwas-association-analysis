@@ -4,13 +4,13 @@
 
 This project analyzes GWAS summary statistics from the ILAE3 epilepsy meta-analysis. After quality control, it produces Manhattan and QQ plots, identifies lead SNPs, and annotates them with nearby genes using Ensembl VEP.
 
-📖 **Read more (detailed write-up):** [View full project page on my portfolio](https://harita-bio.github.io/#/projects/epilepsy-gwas-association-analysis)
+📖 **Read more about the project on:** [My portfolio](https://harita-bio.github.io/#/projects/epilepsy-gwas-association-analysis)
 
 ---
 
 ## Data
 
-- Full summary stats available from the [https://rdcu.be/eH17X].
+- Full summary stats available from [GWAS meta-analysis of over 29,000 people with epilepsy identifies 26 risk loci and subtype-specific genetic architecture] (https://rdcu.be/eH17X)
 - This repo uses a small subset for demonstration (not committed due to size).
 
 ---
