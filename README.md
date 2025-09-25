@@ -4,7 +4,7 @@
 
 This project analyzes GWAS summary statistics from the ILAE3 epilepsy meta-analysis. After quality control, it produces Manhattan and QQ plots, identifies lead SNPs, and annotates them with nearby genes using Ensembl VEP.
 
-📖 **Read more about the project on:** [My portfolio](https://harita-bio.github.io/#/projects/epilepsy-gwas-association-analysis)
+📖 **Read more about the project on:** [My portfolio](https://harita-bio.github.io/#/projects/epilepsy-gwas)
 
 ---
 
